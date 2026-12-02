@@ -23,9 +23,4 @@ Steps only the owner can take, when they choose.
     a test of methods, with no potato amounts. Material for the knowledge base, not a recipe.
   - Skipped: the second Joe Monster link is a joke article, not a recipe; the surimi salad link
     was in the list twice and became one recipe.
-- **Repo settings** as on `tinctures`: Dependabot security updates on; the npm auto-triage preset
-  for development alerts.
-- **Netlify**: confirm the build settings in the UI are empty (`netlify.toml` holds them) and HTTPS
-  is forced on `kuchnia.jakub.page`. Turn off the Netlify Drawer on deploy previews (Project
-  configuration → Build & deploy → Deploy Previews): it injects `/.netlify/scripts/` into preview
-  pages, which the CSP blocks; production must have none (architecture.md § Hosting).
+- **Netlify**: confirm the build settings in the UI are empty (`netlify.toml` holds them).

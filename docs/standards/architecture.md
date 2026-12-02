@@ -94,7 +94,7 @@ else `name`), `optional`. The body holds the family's notes. Labels in Polish: `
   holds none.
 - **Domain** `kuchnia.jakub.page`, the primary domain; `qb-cookbook.netlify.app` 301s
   to it (`netlify.toml`). `jakub.page` uses Netlify DNS, so the record lives in that zone — never
-  at the registrar. HTTPS: Let's Encrypt via Netlify, forced.
+  at the registrar. HTTPS: Let's Encrypt via Netlify; `.page` is HSTS-preloaded, so browsers never use HTTP.
 - **Caching, no service worker.** `/_astro/` is content-hashed and cached a year (`immutable`); a
   page revalidates.
 - **Nothing injected into production HTML** — no badge, no snippets, form detection off.

@@ -43,6 +43,8 @@ The product is what this spec lists; anything else is out of scope until added h
 - **A static site**: every page is prepared in advance; interactive parts run in the visitor's
   browser, only where needed. No server, no accounts.
 - **Current browsers only**: the latest Chrome, Edge, Firefox and Safari, on computers and phones.
+- **Fast on a phone on mobile data**: a page opens in a moment, with nothing to install.
+- **Free to run**: hosting within a free plan; no paid service the site depends on.
 
 ## The look
 
@@ -52,19 +54,19 @@ beside it.
 
 ## Site map
 
-| Page             | Holds                                                            | Area       |
-| ---------------- | ---------------------------------------------------------------- | ---------- |
-| Strona główna    | What the site is, the way into the list, recommended recipes     | SITE       |
-| Przepisy         | Every recipe: orders, filters, search, „Co mam w domu?”          | LIST       |
-| A recipe         | The recipe itself                                                | RECIPE     |
-| Chcemy spróbować | Recipes waiting to be cooked (a page or a filter: open)          | LIST       |
-| Narzędzia        | Converters, the shopping list, the week's plan                   | TOOL, COOK |
-| Baza wiedzy      | Freezing, substitutions, techniques, glossary, what can go wrong | KNOW       |
-| Składniki        | A page per ingredient and the recipes that use it                | INGR       |
-| Sprzęt           | The family's kitchen kit and what it is used for                 | KIT        |
-| Śniadaniówki     | School lunch boxes                                               | LUNCH      |
-| O stronie        | Whose recipes, where the drafts come from                        | SITE       |
-| Prywatność       | What the host sees of a visit; that nothing is collected         | SITE       |
+| Page             | Holds                                                              | Area       |
+| ---------------- | ------------------------------------------------------------------ | ---------- |
+| Strona główna    | What the site is, the way into the list, recommended recipes       | SITE       |
+| Przepisy         | Every recipe: orders, filters, search, „Co mam w domu?”            | LIST       |
+| A recipe         | The recipe itself                                                  | RECIPE     |
+| Chcemy spróbować | Recipes waiting to be cooked (a page or a filter: open)            | LIST       |
+| Narzędzia        | Converters, the shopping list, the week's plan                     | TOOL, COOK |
+| Baza wiedzy      | Freezing, substitutions, techniques, Słowniczek, what can go wrong | KNOW       |
+| Składniki        | A page per ingredient and the recipes that use it                  | INGR       |
+| Sprzęt           | The family's kitchen kit and what it is used for                   | KIT        |
+| Śniadaniówki     | School lunch boxes                                                 | LUNCH      |
+| O stronie        | Whose recipes, where the drafts come from                          | SITE       |
+| Prywatność       | What the host sees of a visit; that nothing is collected           | SITE       |
 
 ## Requirements
 
@@ -112,6 +114,8 @@ itself is out of scope.
 - **No attribution, history or plans**: a requirement says what the site does; who asked and
   when is in git.
 - **No implementation**: no file names, data formats, libraries or layouts in pixels.
+- **Terms**: the [glossary](glossary.md) gives each word one meaning; the spec, the site and every
+  conversation use them as defined there.
 - **Language**: English; words the visitor reads are quoted in Polish, as the page shows them.
 
 ## References

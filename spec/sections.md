@@ -4,13 +4,13 @@ Four sections beyond the recipes. Overview and conventions: [README.md](README.m
 
 ## Baza wiedzy (KNOW)
 
-| ID     | Feature                                                              |
-| ------ | -------------------------------------------------------------------- |
-| KNOW-1 | **Freezing and storage**: what keeps, how long, how to thaw; sourced |
-| KNOW-2 | **Substitutions**: what replaces what, across recipes                |
-| KNOW-3 | **Techniques** the recipes rely on                                   |
-| KNOW-4 | **Glossary** of kitchen words                                        |
-| KNOW-5 | **What can go wrong**, gathered from the recipes' tips               |
+| ID     | Feature                                                                                                                                              |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| KNOW-1 | **Freezing and storage**: what keeps, how long, how to thaw; sourced                                                                                 |
+| KNOW-2 | **Substitutions**: what replaces what, across recipes                                                                                                |
+| KNOW-3 | **Techniques** the recipes rely on                                                                                                                   |
+| KNOW-4 | **Słowniczek**: every term of the [glossary](glossary.md) marked for the site, and the kitchen words the recipes use; a term in a recipe links to it |
+| KNOW-5 | **What can go wrong**, gathered from the recipes' tips                                                                                               |
 
 ## Składniki (INGR)
 
