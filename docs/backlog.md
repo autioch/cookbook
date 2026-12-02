@@ -8,8 +8,7 @@ when its PR merges or the owner has done it.
 
 Steps only the owner can take, when they choose.
 
-- **Confirm the stages above**, or reorder them.
-- **Try the Cookidoo import** with one recipe link (stage 5, D1), if you have an account.
+- **Try the Cookidoo import** with one recipe link (spec MACH-1), if you have an account.
 - **Paste the recipes the agent couldn't use** from your list:
   - Ervegan, [twarożek z nerkowców](https://ervegan.com/2015/01/idealny-twarozek-z-orzechow-nerkowca/):
     the site blocks bots (captcha). It becomes the second version of Ser z nerkowców.
