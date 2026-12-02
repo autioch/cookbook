@@ -16,13 +16,13 @@ src/
 ├─ content/recipes/      # one Markdown file per recipe (§ Recipe files)
 ├─ content.config.ts     # the recipes' schema: the build fails on a wrong file
 ├─ pages/                # routes only: index, przepisy/ (the list, [slug] a recipe), o-stronie,
-│                        # prywatnosc, 404; endpoints robots.txt.ts, sitemap.xml.ts,
+│                        # prywatnosc, 404; endpoints robots.txt.ts,
 │                        # .well-known/security.txt.ts
 ├─ recipes/              # RecipePage, RecipeList, Finder (match.ts its logic, finder.ts the page);
 │                        # side.ts; labels.ts (meals, heat, statuses and amounts in Polish), recipes.ts
 │                        # (the collection A–Z, a recipe's products), jsonLd.ts
 └─ shared/               # the site shell: styles.css (tokens, reset, base), fonts.css, consts.ts
-                         # (AUTHOR, SITE_NAME), pages.ts (menu, footer, sitemap), slug.ts,
+                         # (AUTHOR, SITE_NAME), pages.ts (menu, footer), slug.ts,
                          # typeset.ts (no-break spaces, also in Markdown); PageLayout, SiteHeader,
                          # SiteFooter, PrintButton
 public/                  # favicon.svg, apple-touch-icon.png, og.png
@@ -69,7 +69,7 @@ iPad stuck on an old iOS is the case to watch in the drive.
 | ----------------------- | ------------------------------------------------------ |
 | Product scope and rules | `spec/`                                                |
 | Recipes                 | `src/content/recipes/`, schema in `content.config.ts`  |
-| Pages, menu, sitemap    | `src/shared/pages.ts`                                  |
+| Pages, menu             | `src/shared/pages.ts`                                  |
 | Site origin             | `scripts/dist.mjs` `ORIGIN`                            |
 | Headers, CSP, build     | `netlify.toml`                                         |
 | Dependency versions     | `package.json` + `package-lock.json`; Node in `.nvmrc` |

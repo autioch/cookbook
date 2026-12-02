@@ -23,6 +23,7 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Cross-Origin-Opener-Policy = "same-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-Robots-Tag = "noindex"
 
 # Astro's bundles carry a content hash in the name, so they never change: a repeat visit loads them
 # from the browser cache with no request.

@@ -23,4 +23,3 @@ Steps only the owner can take, when they choose.
     a test of methods, with no potato amounts. Material for the knowledge base, not a recipe.
   - Skipped: the second Joe Monster link is a joke article, not a recipe; the surimi salad link
     was in the list twice and became one recipe.
-- **Netlify**: confirm the build settings in the UI are empty (`netlify.toml` holds them).

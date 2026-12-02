@@ -32,7 +32,8 @@ plain HTTP never reaches the site. Headers, all in [`netlify.toml`](../../netlif
   and script sink (`innerHTML`, `eval` …) and no policy may unlock one.
 - `Strict-Transport-Security` (2 years, subdomains, preload), `X-Content-Type-Options: nosniff`,
   `Referrer-Policy: strict-origin-when-cross-origin`, `Cross-Origin-Opener-Policy: same-origin`,
-  `Permissions-Policy` denying camera, microphone, geolocation.
+  `Permissions-Policy` denying camera, microphone, geolocation; `X-Robots-Tag: noindex` (with a
+  `noindex` meta on every page and no sitemap: the site is not listed, [spec SITE-8](../../spec/site.md)).
 - `/_astro/*` only: `Cache-Control: public, max-age=31536000, immutable`.
 
 On `*.netlify.app` Netlify replaces our HSTS with its own; ours applies on the custom domain.
