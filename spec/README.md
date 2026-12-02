@@ -31,7 +31,7 @@ The product is what this spec lists; anything else is out of scope until added h
 4. **Facts are sourced.** Food safety, storage times, history and measures name their source; a
    fact without one is left out.
 5. **Private.** Nothing a visitor ticks, types or saves leaves their device. No accounts, tracking
-   or cookies.
+   or cookies. The site is not listed by search engines; it is found by its address.
 6. **Complete on arrival.** Every page reads and prints without its interactive parts; they only
    add to it.
 7. **Polish.** Every word a visitor sees, and every address, is Polish.
@@ -92,6 +92,7 @@ itself is out of scope.
 - Accounts, comments, ratings, newsletters, ads, a shop, affiliate links.
 - Nutrition: calories, diets, health claims, composed lunch boxes.
 - Video; other languages.
+- Working without an internet connection.
 - Adding or editing recipes on the site itself.
 
 ## Open issues
