@@ -1,6 +1,6 @@
 # Getting recipes in without Markdown — proposals (2026-11)
 
-Input for the first decision ([backlog.md § Now](../backlog.md#now--her-first-look)), not a rule.
+Input for adding recipes on the site, an exception the owner decides later ([spec § How recipes get in](../../spec/README.md#how-recipes-get-in)); not a rule.
 The question: how does the owner's wife add and edit a recipe, with neither her nor the owner
 touching Markdown, on a static site with no server?
 

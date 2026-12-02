@@ -6,10 +6,10 @@
 
 | What                     | Where                                                                                 |
 | ------------------------ | ------------------------------------------------------------------------------------- |
-| Product vision           | [`docs/vision.md`](docs/vision.md)                                                    |
+| Product spec             | [`spec/`](spec/README.md)                                                             |
 | Agent instructions       | [`CLAUDE.md`](CLAUDE.md) → [`docs/`](docs/)                                           |
 | Netlify site, DNS, HTTPS | [`docs/standards/architecture.md` § Hosting](docs/standards/architecture.md#hosting)  |
-| What's next              | [`docs/backlog.md`](docs/backlog.md) — the agreed queue and the owner's steps         |
+| What's next              | [`docs/backlog.md`](docs/backlog.md) — the build queue and the owner's steps          |
 | Research                 | [`docs/research/`](docs/research/) — editing options, ideas                           |
 | How work is done         | [`docs/workflow.md`](docs/workflow.md); rules in [`docs/standards/`](docs/standards/) |
 

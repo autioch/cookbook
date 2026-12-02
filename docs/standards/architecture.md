@@ -1,7 +1,7 @@
 # Architecture
 
 What the repo is and where things live. [development.md](development.md) owns conventions and
-commands; [security.md](security.md) the posture; [docs/vision.md](../vision.md) the product;
+commands; [security.md](security.md) the posture; [spec/](../../spec/README.md) the product;
 [styling.md](styling.md) the look.
 
 ## Layout
@@ -13,7 +13,7 @@ has behaviour, its DOM script (`kebab-case.ts`), its logic in a plain module bes
 
 ```text
 src/
-├─ content/recipes/      # one Markdown file per recipe (vision.md § The recipe file)
+├─ content/recipes/      # one Markdown file per recipe (§ Recipe files)
 ├─ content.config.ts     # the recipes' schema: the build fails on a wrong file
 ├─ pages/                # routes only: index, przepisy/ (the list, [slug] a recipe), o-stronie,
 │                        # prywatnosc, 404; endpoints robots.txt.ts, sitemap.xml.ts,
@@ -31,7 +31,8 @@ scripts/                 # never published: check-repo; on dist/ the gate's chec
                          # ORIGIN in dist.mjs); a11y (CI; browser.mjs drives the browser); live-* (weekly)
 astro.config.mjs         # site (ORIGIN from dist.mjs), trailing slashes, build options
 netlify.toml             # build, the Netlify host's redirect, security headers
-docs/                    # agent docs, the vision, research — never published
+docs/                    # agent docs, research — never published
+spec/                    # the product spec — never published
 ```
 
 ## Rendering
@@ -66,13 +67,24 @@ iPad stuck on an old iOS is the case to watch in the drive.
 
 | State                   | Owner                                                  |
 | ----------------------- | ------------------------------------------------------ |
-| Product scope and rules | `docs/vision.md`                                       |
+| Product scope and rules | `spec/`                                                |
 | Recipes                 | `src/content/recipes/`, schema in `content.config.ts`  |
 | Pages, menu, sitemap    | `src/shared/pages.ts`                                  |
 | Site origin             | `scripts/dist.mjs` `ORIGIN`                            |
 | Headers, CSP, build     | `netlify.toml`                                         |
 | Dependency versions     | `package.json` + `package-lock.json`; Node in `.nvmrc` |
 | DNS record `kuchnia`    | Netlify DNS zone `jakub.page`                          |
+
+## Recipe files
+
+One Markdown file per recipe, `src/content/recipes/<slug>.md`, the slug its address; the schema in
+`content.config.ts` fails the build on a missing or wrong field
+([spec/recipe-content.md](../../spec/recipe-content.md) says what a recipe holds). Fields: `title`,
+`summary`, `categories` (sniadanie, obiad, zupa, kolacja, deser, przekaska), `status` (szkic,
+sprawdzony), `servings`, `time` (`active`, `total` minutes), optional `spice` (0–3) and `kids`
+(tak, tak-sobie, nie), `ingredients` and `steps` as lists of sections (optional `title`, `items`),
+`sources`. An ingredient: `name`, optional `amount`, `unit`, `note`, `product` (the finder's name,
+else `name`), `optional`. The body holds the family's notes. Labels in Polish: `recipes/labels.ts`.
 
 ## Hosting
 

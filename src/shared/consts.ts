@@ -4,5 +4,5 @@ export const AUTHOR = {
   url: 'https://jakub.page',
 } as const;
 
-/** The product's name in every visitor-facing text — a working name until the owners pick one (backlog). */
+/** The product's name in every visitor-facing text (the owner's wife's pick: spec/README.md). */
 export const SITE_NAME = 'Nasza kuchnia';

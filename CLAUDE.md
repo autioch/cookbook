@@ -6,18 +6,18 @@ site shows.
 
 ## What this is
 
-**Nasza kuchnia** (working name) — the family's own cooking recipes in Polish, a home notebook
+**Nasza kuchnia** — the family's own cooking recipes in Polish, a home notebook
 made a site, at **kuchnia.jakub.page**: dinners, soups, breakfasts, desserts, snacks for guests; a
 page per recipe that **is the recipe**, and a finder for "what can I make from what's at home".
-The owner's wife runs it and decides what it becomes; readers: family and friends. The product contract is [docs/vision.md](docs/vision.md).
+The owner's wife runs it and decides what it becomes; readers: family and friends. The product contract is [spec/](spec/README.md): business requirements, by ID.
 Stack: **Astro (static output) · TypeScript, no UI framework · npm · Netlify** — no server code
 ([architecture.md § Rendering](docs/standards/architecture.md#rendering)).
 The config, gate scripts and process come from the owner's `autioch/tinctures` (itself from
 `autioch/card-game-almanac`); the site's own code and look go their own way. Every change ships to
 a production standard.
 
-**Status: her verdict is in** — the owner's wife has judged the proof of concept; the work goes in
-stages, each a Feature with its own spec ([backlog.md](docs/backlog.md)). After a break → [workflow.md § Returning](docs/workflow.md#returning).
+**Status: writing the spec** (owner) — the owner's wife has judged the proof of concept; its live
+site stays while [spec/](spec/README.md) is written, overview first, then each area in detail. After a break → [workflow.md § Returning](docs/workflow.md#returning).
 
 ## Working style
 
@@ -51,19 +51,19 @@ Match the request to the **first row that fits**, then follow that path in
 [workflow.md](docs/workflow.md). When two rows fit, **take the heavier one** — a change escalates
 mid-flight, it doesn't balloon in place.
 
-| The request is…                                                                               | Path                                                                                                                                             | Read first                                                                                                    |
-| --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| **A question** — "how does X work", "where is Y"                                              | Answer it. No branch, no commit.                                                                                                                 | only the files in question                                                                                    |
-| **An unproven idea** — "can we…", "would it work if…", anything with a real feasibility doubt | [**Investigate**](docs/workflow.md#investigate) — de-risk, give a verdict, **don't build**. "No" is a win.                                       | whatever the question needs                                                                                   |
-| **A trivial edit** — wording, a config value, a pointer fix; no code, no judgment             | [**Direct**](docs/workflow.md#direct) — edit → gate → branch → PR                                                                                | just the file                                                                                                 |
-| **A bug**                                                                                     | [**Fix**](docs/workflow.md#fix) — reproduce it **observed broken** first, then fix                                                               | [development.md § Testing](docs/standards/development.md#testing) + the code at fault                         |
-| **A bounded change** — one behavior: a copy/style edit, a header, a config change             | [**Bounded**](docs/workflow.md#bounded) — pin the edges → branch → build → verify → close out                                                    | [development.md](docs/standards/development.md) + the source it touches                                       |
-| **A real feature** — a new page, a build step, any script, or open product questions          | [**Feature**](docs/workflow.md#feature) — agree a spec → ordered plan → build step by step → review → reconcile → close out                      | [architecture.md](docs/standards/architecture.md) + [development.md](docs/standards/development.md)           |
-| **"Review this" / "is this safe"**                                                            | [**Review pass**](docs/workflow.md#the-review-pass) — findings only; don't fix unless asked                                                      | [security.md](docs/standards/security.md) + [development.md § Testing](docs/standards/development.md#testing) |
-| **Docs drifted**, or you just changed code                                                    | [**Sync**](docs/workflow.md#sync) — the doc-sync map decides which docs                                                                          | [development.md § keeping docs in sync](docs/standards/development.md#keeping-docs-in-sync)                   |
-| **Recipe content** — a new recipe, a fact, a safety line; any visitor-facing text             | **Bounded** — `src/content/recipes/<slug>.md` + [sources.md](docs/sources.md), per [vision.md § The recipe file](docs/vision.md#the-recipe-file) | [vision.md](docs/vision.md) + the sources + `.claude/skills/polish-copy/SKILL.md`                             |
-| **A cleanup** — "porządki w kodzie", "uprość kod", "clean up the code"                        | [**Cleanup**](docs/workflow.md#cleanup) — run the on-demand checks, report findings, fix what the owner picks                                    | [development.md](docs/standards/development.md)                                                               |
-| **Reusing something from `autioch/tinctures` or `autioch/card-game-almanac`**                 | **Bounded** or **Feature** by size — copy the file (`gh api …/contents/<path>`), adapt it to this site                                           | that file + [architecture.md](docs/standards/architecture.md)                                                 |
+| The request is…                                                                               | Path                                                                                                                                | Read first                                                                                                    |
+| --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **A question** — "how does X work", "where is Y"                                              | Answer it. No branch, no commit.                                                                                                    | only the files in question                                                                                    |
+| **An unproven idea** — "can we…", "would it work if…", anything with a real feasibility doubt | [**Investigate**](docs/workflow.md#investigate) — de-risk, give a verdict, **don't build**. "No" is a win.                          | whatever the question needs                                                                                   |
+| **A trivial edit** — wording, a config value, a pointer fix; no code, no judgment             | [**Direct**](docs/workflow.md#direct) — edit → gate → branch → PR                                                                   | just the file                                                                                                 |
+| **A bug**                                                                                     | [**Fix**](docs/workflow.md#fix) — reproduce it **observed broken** first, then fix                                                  | [development.md § Testing](docs/standards/development.md#testing) + the code at fault                         |
+| **A bounded change** — one behavior: a copy/style edit, a header, a config change             | [**Bounded**](docs/workflow.md#bounded) — pin the edges → branch → build → verify → close out                                       | [development.md](docs/standards/development.md) + the source it touches                                       |
+| **A real feature** — a new page, a build step, any script, or open product questions          | [**Feature**](docs/workflow.md#feature) — agree a spec → ordered plan → build step by step → review → reconcile → close out         | [architecture.md](docs/standards/architecture.md) + [development.md](docs/standards/development.md)           |
+| **"Review this" / "is this safe"**                                                            | [**Review pass**](docs/workflow.md#the-review-pass) — findings only; don't fix unless asked                                         | [security.md](docs/standards/security.md) + [development.md § Testing](docs/standards/development.md#testing) |
+| **Docs drifted**, or you just changed code                                                    | [**Sync**](docs/workflow.md#sync) — the doc-sync map decides which docs                                                             | [development.md § keeping docs in sync](docs/standards/development.md#keeping-docs-in-sync)                   |
+| **Recipe content** — a new recipe, a fact, a safety line; any visitor-facing text             | **Bounded** — `src/content/recipes/<slug>.md` + [sources.md](docs/sources.md), per [spec/recipe-content.md](spec/recipe-content.md) | [spec/recipe-content.md](spec/recipe-content.md) + the sources + `.claude/skills/polish-copy/SKILL.md`        |
+| **A cleanup** — "porządki w kodzie", "uprość kod", "clean up the code"                        | [**Cleanup**](docs/workflow.md#cleanup) — run the on-demand checks, report findings, fix what the owner picks                       | [development.md](docs/standards/development.md)                                                               |
+| **Reusing something from `autioch/tinctures` or `autioch/card-game-almanac`**                 | **Bounded** or **Feature** by size — copy the file (`gh api …/contents/<path>`), adapt it to this site                              | that file + [architecture.md](docs/standards/architecture.md)                                                 |
 
 **Two reads are conditional, on every path:** touch anything visual →
 [styling.md](docs/standards/styling.md); touch headers, redirects, a third-party origin, client
@@ -72,9 +72,9 @@ storage or secrets → [security.md](docs/standards/security.md).
 **Before you verify anything, read [development.md § Testing](docs/standards/development.md#testing).** It is the testing source of
 truth — what to check, how, and the traps that make a check pass without exercising anything.
 
-**"What's next?"** → [backlog.md](docs/backlog.md), the agreed queue and the owner's steps; work
-agreed in chat goes there, and leaves when its PR merges. Ideas not yet agreed, other sites
-compared: [docs/research/](docs/research/) — input, not rules.
+**"What's next?"** → [backlog.md](docs/backlog.md), the build queue and the owner's steps. What the
+product must do — agreed or undecided — is in [spec/](spec/README.md); other sites compared and
+other research: [docs/research/](docs/research/) — input, not rules.
 
 ## Always, whatever the path
 
@@ -88,7 +88,7 @@ compared: [docs/research/](docs/research/) — input, not rules.
 - **Docs you author obey the doc bar** — short, blunt, **pointer-first**: state the **current**
   behavior and **why** — the argument, never the history (that's `git log`; an owner's decision is
   marked `(owner)`, never dated), never research notes,
-  never a speculative future (future work lives only in [backlog.md](docs/backlog.md)) — and
+  never a speculative future (product requirements live only in [spec/](spec/README.md)) — and
   **link the doc that owns a rule instead of restating it**. Loaded docs are paid context: this file stays **≤ 175 lines** and stays a router; each
   standards doc stays **≤ 350**.
 - **Production quality is the floor**, not "good enough for now". WCAG AA, keyboard-complete,
@@ -98,7 +98,7 @@ compared: [docs/research/](docs/research/) — input, not rules.
   ([styling.md § Ground rules](docs/standards/styling.md#ground-rules--the-floor)). **Polish only,
   light theme** (owner; a dark theme agreed, in the backlog): visitor-facing text in Polish; docs and code stay English.
 - **A family notebook, not a magazine.** No ads, no selling, no brands, no health or diet
-  claims ([vision.md § Principles](docs/vision.md#principles)).
+  claims ([spec § Principles](spec/README.md#principles)).
 - **Static, no server.** Every page is built ahead; a script only works on what's on the page.
   A Netlify Function eats the Free plan's hard quota — only as a last resort, **confirmed by the
   owner** first. What a visitor types never leaves their device; an origin the page talks to,
@@ -106,7 +106,7 @@ compared: [docs/research/](docs/research/) — input, not rules.
   [trust model](docs/standards/security.md#trust-model) — rewrite it first.
 - **Recipes are the family's.** An amount or step comes from the family or from a draft the
   family asked for (status `szkic`, its sources named); never invented; text is written fresh,
-  never copied from another site or a book ([vision.md § Principles](docs/vision.md#principles)).
+  never copied from another site or a book ([spec § Principles](spec/README.md#principles)).
 - **Scripts are our own TypeScript modules**, bundled into `_astro/` — no UI framework, nothing inline.
 - **Native first:** no tool or dependency where a built-in (Node, npm, Astro, the platform) meets
   every requirement. Versions exact, each ≥ 2 weeks old:

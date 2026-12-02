@@ -10,7 +10,7 @@ storage, no request the page makes** — the CSP has no `connect-src`, so it fal
 Netlify) — pinned exactly and installed from the lockfile. Netlify serves the static site and may
 process routine request data; there is no app analytics, cookie or account.
 
-**What a visitor ticks stays on their device** ([vision.md § Principles](../vision.md#principles)):
+**What a visitor ticks stays on their device** ([spec § Principles](../../spec/README.md#principles)):
 a script (today the list's finder) reads the page and its own fields and may write the URL's
 query, nothing else. Outbound links (sources) are plain links: the visitor decides to follow them.
 

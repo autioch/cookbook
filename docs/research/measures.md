@@ -1,6 +1,6 @@
 # Kitchen measures — grams in a glass and a spoon
 
-Research input for [comparison.md](comparison.md) rows A8, B3 and D10, agreed in [backlog.md](../backlog.md); not yet on the site.
+Research input for [comparison.md](comparison.md) rows A8, B3 and D10, agreed in [spec/](../../spec/README.md) (RECIPE-6, TOOL-1, TOOL-3); not yet on the site.
 
 **Sizes**, as Kwestia Smaku states them and AniaGotuje uses them: szklanka 250 ml, łyżka
 15 ml, łyżeczka 5 ml, all level.

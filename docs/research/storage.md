@@ -1,7 +1,7 @@
 # Storage and freezing — per recipe
 
 Research input for [comparison.md](comparison.md) rows B16 and D11, agreed in
-[backlog.md](../backlog.md); not yet on the site.
+[spec/](../../spec/README.md) (RECIPE-3, KNOW-1); not yet on the site.
 
 ## Sources
 

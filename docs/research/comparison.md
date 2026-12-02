@@ -2,7 +2,7 @@
 
 Research input, November 2026, for the owners' review: not rules and not agreed work. What other
 sites put on the **whole site** (part A) and on **one recipe's page** (part B), set against what
-Nasza kuchnia has, how the ideas in [ideas.md](ideas.md) look on the same sites (part C), the owner's later ideas
+Nasza kuchnia has, how the earlier ideas look on the same sites (part C), the owner's later ideas
 (D), what the sister site Nalewki Jakuba offers to reuse (E) and pages to add (F). Rows
 are numbered (A1, B5…) so a review can point at them. The sites are the ones the family cooks from
 (the owner's links); each was read from its home page and the recipe page the owner linked, by its
@@ -10,7 +10,7 @@ text and its page source. Anything else on a site is unread.
 
 Key: ✓ has it · ~ partly · – no · ? couldn't tell. **Take?** is the agent's proposal, for the
 owners to pick: **yes**, **maybe**, **no**, **later** (agreed for after the proof of concept), or
-**have** (the site does it already). The owner's wife's picks are in [backlog.md](../backlog.md).
+**have** (the site does it already). The owner's wife's picks are in [spec/](../../spec/README.md).
 
 ## The gap
 
@@ -123,7 +123,7 @@ read).
 
 ## C. Ideas
 
-Each idea from [ideas.md](ideas.md) and the agent's new ones (C14–C22) against the same sites.
+Each earlier idea and the agent's new ones (C14–C22) against the same sites.
 
 | #   | Idea                                                               | Seen where                                   | Take?                                                       |
 | --- | ------------------------------------------------------------------ | -------------------------------------------- | ----------------------------------------------------------- |
