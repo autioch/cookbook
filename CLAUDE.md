@@ -16,8 +16,8 @@ The config, gate scripts and process come from the owner's `autioch/tinctures` (
 `autioch/card-game-almanac`); the site's own code and look go their own way. Every change ships to
 a production standard.
 
-**Status: experiment first (owner)** — a proof of concept for the owner's wife to judge; her verdict
-starts the real spec ([backlog.md](docs/backlog.md)). After a break → [workflow.md § Returning](docs/workflow.md#returning).
+**Status: her verdict is in** — the owner's wife has judged the proof of concept; the work goes in
+stages, each a Feature with its own spec ([backlog.md](docs/backlog.md)). After a break → [workflow.md § Returning](docs/workflow.md#returning).
 
 ## Working style
 
@@ -96,7 +96,7 @@ compared: [docs/research/](docs/research/) — input, not rules.
   normal sizes that all scale with the browser's zoom and text size, AAA text contrast, words on
   every control
   ([styling.md § Ground rules](docs/standards/styling.md#ground-rules--the-floor)). **Polish only,
-  light theme** (owner; dark maybe later): visitor-facing text in Polish; docs and code stay English.
+  light theme** (owner; a dark theme agreed, in the backlog): visitor-facing text in Polish; docs and code stay English.
 - **A family notebook, not a magazine.** No ads, no selling, no brands, no health or diet
   claims ([vision.md § Principles](docs/vision.md#principles)).
 - **Static, no server.** Every page is built ahead; a script only works on what's on the page.

@@ -1,9 +1,9 @@
 # Product vision
 
 The contract: what the site is, for whom, and the rules every page keeps. Decided points are marked
-(owner); the rest is proposed — a proof of concept for the owner's wife to judge. Her verdict
-starts the real spec, in stages ([workflow.md § Feature](workflow.md#feature)); the open decisions
-are in [backlog.md](backlog.md).
+(owner). The owner's wife has judged the proof of concept: what she kept stands here, what she
+asked for is queued in stages in [backlog.md](backlog.md), each specced as a
+[Feature](workflow.md#feature).
 
 ## What it is
 
@@ -48,7 +48,7 @@ browser, high contrast, words on every control, a 44 px target
   Nothing a visitor ticks leaves their device. The page is complete without scripts: the list
   shows every recipe.
 - **Polish only**, Polish slugs (`/przepisy/zupa-pomidorowa/`). Docs and code stay English.
-- **Light theme only** (owner) — a dark one if the owner's wife wants it.
+- **Light theme first**; a dark one too (the owner's wife's pick), in the [backlog](backlog.md).
 
 ## The recipe file
 
