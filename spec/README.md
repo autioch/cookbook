@@ -16,13 +16,13 @@ The product is what this spec lists; anything else is out of scope until added h
 
 - **The family**, adults and children, and **friends** a recipe is shared with.
 - **In the kitchen, on a phone, with wet hands**; on a tablet; at a desk planning the week.
-- **The owners** decide what goes on the site; recipes reach it through them (§ How recipes get
-  in).
+- **The owners**: the owner's wife runs the site day to day and has the final word on what it
+  becomes; recipes reach it through the owners (§ How recipes get in).
 
 ## Principles
 
 1. **The recipe first.** Nothing between a recipe's title and its ingredients that the cook does
-   not need on the day. Tips and notes come after the steps and stay short.
+   not need on the day. Tips and notes come after the steps and stay short — never a wall of text.
 2. **The family's recipes.** Every amount and step is the family's own, or a draft from the web,
    rewritten in the site's own words, marked „Do sprawdzenia” with its sources named until the
    family cooks and corrects it.
@@ -98,7 +98,7 @@ itself is out of scope.
 ## Open issues
 
 - **Versions of one dish** (RECIPE-24): one page with a section per version, or separate pages
-  linked to each other.
+  linked to each other; decided when a real case comes up.
 - **Difficulty** (RECIPE-2): needs a rule for what makes a recipe easy or hard.
 - **The list's second order** (LIST-2): by meal, or sweet / savoury.
 - **Possible, not in scope:** where a dish comes from (one line); what's in season; one suggested

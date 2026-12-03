@@ -3,8 +3,6 @@
 The Przepisy page: every recipe, and the ways to narrow it down to tonight's dinner. Overview and
 conventions: [README.md](README.md).
 
-shows today.
-
 ## Features
 
 | ID      | Feature                                                                                                                                                                |

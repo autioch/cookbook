@@ -67,10 +67,10 @@ on the site's Słowniczek (KNOW-4) the first time a recipe needs it, with a sour
 
 Not on the site.
 
-| Term            | Meaning                                                            |
-| --------------- | ------------------------------------------------------------------ |
-| **the owners**  | The two people who run the site and decide what is on it           |
-| **the family**  | The owners' household, whose recipes these are                     |
-| **the agent**   | The AI assistant that writes recipes into the site and builds it   |
-| **requirement** | One line of this spec with an ID (`LIST-3`): what the site must do |
-| **PoC**         | The proof of concept: the site as it is before this spec is built  |
+| Term            | Meaning                                                                             |
+| --------------- | ----------------------------------------------------------------------------------- |
+| **the owners**  | The two people the site belongs to; the owner's wife runs it and has the final word |
+| **the family**  | The owners' household, whose recipes these are                                      |
+| **the agent**   | The AI assistant that writes recipes into the site and builds it                    |
+| **requirement** | One line of this spec with an ID (`LIST-3`): what the site must do                  |
+| **PoC**         | The proof of concept: the site as it is before this spec is built                   |
