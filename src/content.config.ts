@@ -1,4 +1,4 @@
-// The recipe model (docs/vision.md § The recipe file): what a recipe page and the list read. The
+// The recipe model (spec/recipe-content.md; architecture.md § Recipe files): what a recipe page and the list read. The
 // build fails on a missing or wrong field. An experiment: the family decides what stays.
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';

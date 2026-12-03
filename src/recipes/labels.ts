@@ -1,4 +1,4 @@
-/** The recipe file's fixed words and how the page says them in Polish (docs/vision.md § The recipe file). */
+/** The recipe file's fixed words and how the page says them in Polish (spec/recipe-content.md). */
 
 /** A recipe's meals; one recipe may be several (toasts: śniadanie and kolacja). */
 export const CATEGORIES = {

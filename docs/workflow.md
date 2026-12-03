@@ -77,7 +77,7 @@ exact behavior, in and out of scope, data-model changes, UI placement, platform 
 and **testable acceptance criteria**. Batch related questions; propose defaults grounded in the docs.
 
 **Smallest coherent slice that delivers value** — enhancements go to the
-[backlog](backlog.md), explicitly; the contract states only what gets built.
+[spec/](../spec/README.md) as undecided, explicitly; the plan states only what gets built.
 **Converge before recording**: play the spec back and iterate until you agree, then write it down.
 This is the one artifact worth a file — `docs/plan.md` — because the build reads it back across
 sessions.
@@ -116,7 +116,7 @@ fix to match the spec, or if the spec is what's wrong, ask, record, reconcile ag
 
 See [Close-out](#close-out), plus: run a **repo-wide doc reconcile** (the backstop for whatever the
 per-commit syncs missed), move the spec's lasting product rules into
-[vision.md](vision.md) (the product contract), and **delete `docs/plan.md`** — the durable record
+[spec/](../spec/README.md) (the product contract), and **delete `docs/plan.md`** — the durable record
 is the PR and the git history.
 
 ## The review pass

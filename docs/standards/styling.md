@@ -3,7 +3,7 @@
 **Scope — the visual _how_.** The platform floor is in [CLAUDE.md](../../CLAUDE.md); verification
 in [development.md § Testing](development.md#testing); the CSS layers in
 [development.md § Code structure](development.md#code-structure). Who reads the site, and why the
-floor below sits above WCAG AA: [vision.md § Who it's for](../vision.md#who-its-for).
+floor below sits above WCAG AA: [spec § Who it is for](../../spec/README.md#who-it-is-for).
 
 ## Direction
 
@@ -83,7 +83,7 @@ The list's tiles fill the width in columns of at least 20rem (a grid, no query).
 
 ## Words
 
-- The product is **Nasza kuchnia** (`SITE_NAME`, a working name) in every visitor-facing text;
+- The product is **Nasza kuchnia** (`SITE_NAME`, the owner's wife's pick) in every visitor-facing text;
   `cookbook` only as an identifier (the repo).
 - One word for one thing: **przepis**, **składniki**, **przygotowanie**, **porcja**, **posiłek**
   (śniadanie, obiad, zupa, kolacja, deser, przekąska).

@@ -138,8 +138,8 @@ a header line), and what is **pending or unverifiable**. **A green gate alone is
 
 **Durable docs** — CLAUDE.md, README.md, everything under `docs/` but `docs/research/` — describe
 the **current** state and why, and never contradict the code. No history (that's `git log`), no
-research notes (those live in `docs/research/`, dated input, not rules); future work lives only in
-`docs/backlog.md`. A commit that changes code or config updates the docs it affects in the same
+research notes (those live in `docs/research/`, dated input, not rules); product requirements live only in
+`spec/`, the build queue in `docs/backlog.md`. A commit that changes code or config updates the docs it affects in the same
 commit.
 
 | Change                                   | Sync these durable docs                                                           |
@@ -147,13 +147,13 @@ commit.
 | New file or folder in `src/`, `public/`  | `architecture.md` (layout)                                                        |
 | Headers, CSP, an origin fetched, storage | `security.md`; CLAUDE.md (Hosting, Gotchas) if it changes                         |
 | A dependency, script or command          | CLAUDE.md (Commands), README.md, CI, `.claude/launch.json`, § Testing             |
-| A product decision                       | `docs/vision.md` — the section it changes; the PR records why                     |
+| A product decision                       | `spec/` — the area file it changes, by ID; the PR records why                     |
 | Domain or hosting change                 | CLAUDE.md (What this is, Hosting); README.md; `architecture.md` § Hosting; og.png |
 | Working method / process change          | CLAUDE.md (the routing table); `docs/workflow.md`                                 |
 | QA / testing process change              | § Testing                                                                         |
 | New / changed MCP server                 | `.mcp.json`; § MCP servers                                                        |
 | A source cited, dropped or suggested     | `docs/sources.md` — what was taken from it                                        |
-| A backlog item ships or is agreed        | `docs/backlog.md` — delete it in the PR that ships it; add new agreed work        |
+| A backlog item ships or is queued        | `docs/backlog.md` — delete it in the PR that ships it; the spec keeps the rule    |
 
 ## MCP servers
 

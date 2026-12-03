@@ -1,7 +1,7 @@
 # Storage and freezing — per recipe
 
-Research input for [comparison.md](comparison.md) rows B16 and D11, and `/wybor/` F3: not a rule
-and not yet on the site. Waits on the owner's wife's answer.
+Research input for [comparison.md](comparison.md) rows B16 and D11, agreed in
+[spec/](../../spec/README.md) (RECIPE-3, KNOW-1); not yet on the site.
 
 ## Sources
 

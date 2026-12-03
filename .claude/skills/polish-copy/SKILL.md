@@ -20,12 +20,12 @@ facts, then write; check the signs last.
 - **A recipe is the family's**, or a draft they asked for with its sources named; never invent an
   amount, a step or a "U nas w domu…". **Every claim about history, health or food safety has a
   source** you have actually read
-  ([vision.md § Principles](../../../docs/vision.md#principles)). No source → no sentence. Never
+  ([spec § Principles](../../../spec/README.md#principles)). No source → no sentence. Never
   invent a book, a page number, an ISBN, an "expert", a museum or a date. Never write around a gap
   ("brak dostępnych informacji", "nie jest szeroko udokumentowane") — leave the gap out.
 - **Who reads this part?** Someone with the pan in front of them: say what to do, with what, how
   much and how long. No health or diet claims ("zdrowe", "fit", "detoks")
-  ([vision.md § Principles](../../../docs/vision.md#principles)).
+  ([spec § Principles](../../../spec/README.md#principles)).
 - **The mood is a home notebook, calm**
   ([styling.md § Direction](../../../docs/standards/styling.md#direction)): plain kitchen words,
   plain modern spelling, no stylised archaism and no food-blog gush.

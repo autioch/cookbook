@@ -1,6 +1,6 @@
 /**
  * The site map: every page but the home page, the recipes and Not found, in menu order
- * (docs/vision.md § Site map). The header, the footer and the sitemap read it, so a page is added
+ * (spec/README.md § Site map). The header and the footer read it, so a page is added
  * in one place.
  */
 export interface SitePage {
