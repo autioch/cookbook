@@ -7,7 +7,7 @@ What every page shares, and the pages that are not recipes. Overview and convent
 
 | ID      | Feature                                                                                                                                      |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| SITE-1  | **Home page**: what the site is, the way into the list, recommended recipes                                                                  |
+| SITE-1  | **Home page**: what the site is, the way into the list, recommended recipes — chosen by hand by the owners, changed over time                |
 | SITE-2  | **The notebook look**, light                                                                                                                 |
 | SITE-3  | **A dark look** for the evening                                                                                                              |
 | SITE-4  | **Whose site it is**: „Daria, Asia i Jakub” in the footer and on O stronie                                                                   |

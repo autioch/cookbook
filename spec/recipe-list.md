@@ -21,6 +21,6 @@ conventions: [README.md](README.md).
 | LIST-12 | Filters by **kitchen kit**: air fryer, slow cooker, multicooker, Thermomix, Lidlomix                                                                                   |
 | LIST-13 | **Search by name**                                                                                                                                                     |
 | LIST-14 | **Use up a leftover**: the recipes that use the rest of a product, or yesterday's cooked rice or stale bread                                                           |
-| LIST-15 | **„Chcemy spróbować”**: the recipes waiting to be cooked, so good ideas are not lost                                                                                   |
+| LIST-15 | **„Chcemy spróbować”**: a filter on the list for the recipes waiting to be cooked, so good ideas are not lost                                                          |
 | LIST-16 | **Send a choice as a link**: what's ticked and filtered opens the same for the person it is sent to                                                                    |
 | LIST-17 | **Works without its interactive parts**: then the whole list shows                                                                                                     |

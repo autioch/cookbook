@@ -28,8 +28,8 @@ The product is what this spec lists; anything else is out of scope until added h
    family cooks and corrects it.
 3. **A notebook, not a magazine.** No ads, shop, affiliate links, brands, health or diet claims,
    calorie counts or nutrition advice.
-4. **Facts are sourced.** Food safety, storage times, history and measures name their source; a
-   fact without one is left out.
+4. **Facts are sourced.** Food safety, storage times, history and measures name their source, or
+   say plainly that it is how the family does it; a fact with neither is left out.
 5. **Private.** Nothing a visitor ticks, types or saves leaves their device. No accounts, tracking
    or cookies. The site is not listed by search engines; it is found by its address.
 6. **Complete on arrival.** Every page reads and prints without its interactive parts; they only
@@ -54,19 +54,18 @@ beside it.
 
 ## Site map
 
-| Page             | Holds                                                                                    | Area       |
-| ---------------- | ---------------------------------------------------------------------------------------- | ---------- |
-| Strona główna    | What the site is, the way into the list, recommended recipes                             | SITE       |
-| Przepisy         | Every recipe: orders, filters, search, „Co mam w domu?”                                  | LIST       |
-| A recipe         | The recipe itself                                                                        | RECIPE     |
-| Chcemy spróbować | Recipes waiting to be cooked (a page or a filter: open)                                  | LIST       |
-| Narzędzia        | Converters, the shopping list, the week's plan                                           | TOOL, COOK |
-| Baza wiedzy      | Freezing, substitutions, techniques, Słowniczek, what can go wrong, safety, why it works | KNOW       |
-| Składniki        | A page per ingredient and the recipes that use it                                        | INGR       |
-| Sprzęt           | The family's kitchen kit and what it is used for                                         | KIT        |
-| Śniadaniówki     | School lunch boxes                                                                       | LUNCH      |
-| O stronie        | Whose recipes, where the drafts come from                                                | SITE       |
-| Prywatność       | What the host sees of a visit; that nothing is collected                                 | SITE       |
+| Page          | Holds                                                                                    | Area       |
+| ------------- | ---------------------------------------------------------------------------------------- | ---------- |
+| Strona główna | What the site is, the way into the list, recommended recipes                             | SITE       |
+| Przepisy      | Every recipe: orders, filters, search, „Co mam w domu?”                                  | LIST       |
+| A recipe      | The recipe itself                                                                        | RECIPE     |
+| Narzędzia     | Converters, the shopping list, the week's plan                                           | TOOL, COOK |
+| Baza wiedzy   | Freezing, substitutions, techniques, Słowniczek, what can go wrong, safety, why it works | KNOW       |
+| Składniki     | A page per ingredient and the recipes that use it                                        | INGR       |
+| Sprzęt        | The family's kitchen kit and what it is used for                                         | KIT        |
+| Śniadaniówki  | School lunch boxes                                                                       | LUNCH      |
+| O stronie     | Whose recipes, where the drafts come from                                                | SITE       |
+| Prywatność    | What the host sees of a visit; that nothing is collected                                 | SITE       |
 
 ## Requirements
 
@@ -106,7 +105,7 @@ itself is out of scope.
   linked to each other; decided when a real case comes up.
 - **Difficulty** (RECIPE-2): needs a rule for what makes a recipe easy or hard.
 - **The list's second order** (LIST-2): by meal, or sweet / savoury.
-- **Possible, not in scope:** where a dish comes from (one line); what's in season; one suggested
+- **Possible, not in scope:** where a dish comes from (one line); one suggested
   recipe by a main ingredient (dynia, kalafior); a photo of the handwritten original; chosen
   recipes printed as a notebook; a list of what can go in a lunch box, by groups; what the children
   like; the meals on the home page.

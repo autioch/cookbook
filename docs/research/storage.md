@@ -57,8 +57,8 @@ the fridge, 2–3 months frozen; **pierogi** — no source read covers them.
 
 ## To check before anything goes on a page
 
-- **Dżem:** NCHFP's year assumes jars "processed in a canner for the recommended time". Our
-  recipe only turns the hot jars over; the family decides whether the page says so, and NCHFP's
-  figure may not hold for it.
+- **Dżem:** NCHFP's year assumes jars "processed in a canner for the recommended time"; our
+  recipe only turns the hot jars over, so the page gives the family's own practice instead (owner):
+  kept in the fridge, up to a year.
 - **A category is an approximation.** Schabowy as "cooked meat" is fair; the fritters, the
   cashew cheese and baklava need their own source or stay without a line.

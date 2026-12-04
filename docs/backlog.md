@@ -27,10 +27,9 @@ all of them, then it is built, then the next release.
    the recipe data model, from what the sketches show and the criteria need — scaling
    (RECIPE-18, -27), the shopping list (COOK-1), glasses beside grams (RECIPE-6), the timer
    (RECIPE-8), the machine settings (MACH-2, -4). Decide against what `autioch/tinctures` does:
-   - **Units**: there a fixed list (`g`, `ml`, `szt`, `szczypta`, `kropla`, `naOko`), always grams
-     or millilitres, a kitchen measure beside them as text; here `unit` is free text („łyżki”,
-     „ząbki”). Summing and scaling need a fixed list; open: whether łyżka and szklanka are units
-     here (the family cooks by them and has scales, Thermomix included), and Polish plural forms.
+   - **Units** — as tinctures (owner; CONTENT-4): a fixed list (`g`, `ml`, `szt`, `szczypta`,
+     `kropla`, `naOko`), always grams or millilitres, a kitchen measure beside them as text. Here
+     `unit` is free text today („łyżki”, „ząbki”): the recipes move to the fixed list.
    - **Ranges and „ok.”** (`max`, `approx` there): none here.
    - **Steps**: there an object (text, a one-word label, a wait, the tools used); here a plain
      string. The timer and per-step machine settings need an object.
