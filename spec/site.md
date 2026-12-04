@@ -3,8 +3,6 @@
 What every page shares, and the pages that are not recipes. Overview and conventions:
 [README.md](README.md).
 
-shows today.
-
 ## Features
 
 | ID      | Feature                                                                                                                                      |
@@ -17,5 +15,5 @@ shows today.
 | SITE-6  | **Prywatność**: what the host sees of a visit; nothing collected, no cookies                                                                 |
 | SITE-7  | **A menu** to every section of the site map                                                                                                  |
 | SITE-8  | **Not listed by search engines**; found by its address. Apps the family uses (Cookidoo, a shopping-list app) still read a recipe as a recipe |
-| SITE-9  | **Readable by everyone** (README § Who it is for)                                                                                            |
+| SITE-9  | **Readable by everyone** (README § Principles, 8)                                                                                            |
 | SITE-10 | **A clear „not found” page** that leads back to the recipes                                                                                  |

@@ -26,7 +26,7 @@ people who build and run the site. A new term is added here before it is used an
 | **wersja** (version)                | Another way to make the same dish: another method, a machine, another source                                 | site |
 | **uwagi** (notes)                   | What the family adds after the steps: tips, what went wrong, a milder version for children                   | site |
 | **zamiennik** (substitute)          | An ingredient that can replace another                                                                       | site |
-| **znaczek** (tag)                   | A label a recipe carries to be found by: wegetariańskie, na szybko, dla gości, do szkoły…                    | site |
+| **znaczek** (tag)                   | A label a recipe carries to be found by: na szybko, dla gości, do szkoły…                                    | site |
 | **dziennik** (log)                  | The family's record of a recipe: when it was cooked, for whom, what changed                                  | site |
 | **notatka** (note)                  | A reader's own note on a recipe, kept only on their device                                                   | site |
 
@@ -67,10 +67,10 @@ on the site's Słowniczek (KNOW-4) the first time a recipe needs it, with a sour
 
 Not on the site.
 
-| Term            | Meaning                                                            |
-| --------------- | ------------------------------------------------------------------ |
-| **the owners**  | The two people who run the site and decide what is on it           |
-| **the family**  | The owners' household, whose recipes these are                     |
-| **the agent**   | The AI assistant that writes recipes into the site and builds it   |
-| **requirement** | One line of this spec with an ID (`LIST-3`): what the site must do |
-| **PoC**         | The proof of concept: the site as it is before this spec is built  |
+| Term            | Meaning                                                                             |
+| --------------- | ----------------------------------------------------------------------------------- |
+| **the owners**  | The two people the site belongs to; the owner's wife runs it and has the final word |
+| **the family**  | The owners' household, whose recipes these are                                      |
+| **the agent**   | The AI assistant that writes recipes into the site and builds it                    |
+| **requirement** | One line of this spec with an ID (`LIST-3`): what the site must do                  |
+| **PoC**         | The proof of concept: the site as it is before this spec is built                   |
