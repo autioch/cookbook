@@ -81,6 +81,10 @@ beside it.
 | SITE                   | [site.md](site.md)                     | Home page, light and dark look, whose site, O stronie, Prywatność, menu                        |
 | CONTENT                | [recipe-content.md](recipe-content.md) | What a recipe holds, drafts and sources                                                        |
 
+## Success
+
+The owner's wife adds recipes, and the family browses and cooks from the site.
+
 ## How recipes get in
 
 A recipe reaches the owners in any form — typed, a photo of a notebook page, a link — and the

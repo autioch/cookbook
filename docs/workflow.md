@@ -7,6 +7,26 @@ it's what you do. Each path names its steps, its stopping points, and what it le
 mid-flight; it doesn't balloon in place. Escalating is cheap — you keep the work and add the missing
 steps. Discovering at close-out that a "small fix" reshaped a data model is not.
 
+## From idea to page
+
+How a product idea becomes a live page. The paths below are steps inside it; each stage leaves its
+result in one place, so a later session picks up where the last stopped.
+
+| Stage               | What happens                                                                                                                                            | Lives in                                    |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| **1 · Idea**        | Vetted against sense, the principles and the cost ([Investigate](#investigate) on a real feasibility doubt); rejected, parked, or agreed by the owners  | chat; parked → spec § Open issues           |
+| **2 · Requirement** | An agreed idea gets an ID in its area file, in the glossary's words                                                                                     | [spec/](../spec/README.md)                  |
+| **3 · Priority**    | Which release it belongs to                                                                                                                             | [backlog.md](backlog.md)                    |
+| **4 · Detail**      | Behaviour, acceptance criteria, what it does not do, the scenarios it serves; for a new field its data model, for a new page or layout a sketch, agreed | the area file; the model in architecture.md |
+| **5 · Build**       | [Feature](#feature) (or [Bounded](#bounded) when small), planned from the IDs                                                                           | the branch                                  |
+| **6 · Verify**      | Every acceptance criterion checked on the deploy preview, the automated checks green                                                                    | the PR                                      |
+| **7 · Review**      | The owners look at the preview; "merge" ships it                                                                                                        | the PR                                      |
+| **8 · Use**         | The owner's wife adds recipes and the family cooks from the site; what is missing or wrong starts again at 1                                            | —                                           |
+
+**Ready to build:** every ID in the slice is prioritized and detailed (stages 2–4). **Done:** its
+acceptance criteria are checked on the preview, the docs synced, the PR merged. Nothing skips a
+stage; a small change passes through it quickly, not around it.
+
 ## Investigate
 
 For an unproven idea, before any spec. **No app code.** The output is a **verdict**, delivered in
@@ -72,6 +92,8 @@ A real feature: a new data model or contract, several modules, or open product q
 
 ### 1 · Agree the spec
 
+A feature builds IDs that are already detailed in [spec/](../spec/README.md) ([stage 4](#from-idea-to-page));
+a gap found here is detailed there first, so the spec, not the plan, holds the contract.
 The contract — _what_ and _why_, settled **before any code**. Elicit it: target user and problem,
 exact behavior, in and out of scope, data-model changes, UI placement, platform constraints, i18n,
 and **testable acceptance criteria**. Batch related questions; propose defaults grounded in the docs.
