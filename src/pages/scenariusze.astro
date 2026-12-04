@@ -1,0 +1,102 @@
+---
+// Temporary: the owner's wife describes how she plans and cooks, as many situations as she likes,
+// and sends them as a file. Live but unlisted: no menu entry, no link; her scenarios come back into
+// spec/scenarios.md, then it goes (docs/backlog.md).
+import PageLayout from '../shared/PageLayout/PageLayout.astro';
+import { FIELDS } from '../scenarios/fields';
+import '../scenarios/scenarios.css';
+---
+
+<PageLayout title="Jak gotujesz?" description="Sytuacje, w których strona z przepisami ma pomagać.">
+  <main id="main" class="flow scenarios">
+    <h1>Jak gotujesz?</h1>
+    <p class="lede">
+      Opisz sytuacje, w których szukasz przepisu, planujesz posiłki albo gotujesz. Z nich ułożymy,
+      co strona ma robić najpierw.
+    </p>
+    <p>
+      Najlepiej to, co naprawdę się zdarzyło: ostatnie planowanie obiadów, ostatni raz, gdy nie
+      wiedziałaś, co ugotować. Scenariuszy może być ile chcesz, a pole można zostawić puste.
+    </p>
+    <p>
+      Wszystko zapisuje się samo w tym telefonie, więc możesz przerwać i wrócić później. Na końcu
+      pobierz plik i wyślij go Kubie.
+    </p>
+
+    <details class="scenarios__example">
+      <summary>Przykład Kuby</summary>
+      <dl>
+        <dt>Krótka nazwa</dt>
+        <dd>Planujemy obiady i zakupy</dd>
+        <dt>Kiedy, gdzie i na czym</dt>
+        <dd>W piątek wieczorem albo w sobotę rano, w domu.</dd>
+        <dt>Co chcesz osiągnąć</dt>
+        <dd>Obiady na kilka dni, najlepiej na cały tydzień, i jedne zakupy do nich.</dd>
+        <dt>Jak to robisz dziś, krok po kroku</dt>
+        <dd>
+          Wybieramy obiady. Zbieramy składniki ze wszystkich przepisów. Sprawdzamy, co jest w domu.
+          Piszemy, co kupić i gdzie: najczęściej w Lidlu, czasem jeszcze w piekarni albo w mięsnym.
+        </dd>
+        <dt>Co przeszkadza albo zabiera dużo czasu</dt>
+        <dd>Zbieranie i sumowanie składników z kilku przepisów.</dd>
+      </dl>
+    </details>
+
+    <p class="scenarios__nojs">Ta strona działa dopiero z włączonym JavaScriptem w przeglądarce.</p>
+
+    <ol class="scenarios__list" role="list"></ol>
+
+    <div class="scenarios__js scenarios__actions" hidden>
+      <button type="button" class="scenarios__add">
+        Dodaj kolejny scenariusz
+      </button>
+    </div>
+
+    <section class="flow scenarios__js scenarios__send" aria-labelledby="wyslij-h" hidden>
+      <h2 id="wyslij-h">Wyślij Kubie</h2>
+      <p>
+        „Pobierz plik” zapisuje plik tekstowy w telefonie, w Pobranych. Dołącz go do wiadomości na
+        WhatsAppie albo do maila. Jeśli widzisz „Wyślij plik”, menu telefonu otworzy się od razu z
+        plikiem.
+      </p>
+      <div class="scenarios__actions">
+        <button type="button" class="scenarios__download">
+          Pobierz plik
+        </button>
+        <button type="button" class="scenarios__share" hidden>
+          Wyślij plik
+        </button>
+      </div>
+      <p class="scenarios__status" role="status"></p>
+      <button type="button" class="scenarios__reset">
+        Wyczyść wszystkie scenariusze
+      </button>
+    </section>
+
+    <template class="scenarios__template">
+      <li class="scenario">
+        <fieldset>
+          <legend>Scenariusz</legend>
+          {FIELDS.map((field) => (
+            <label class="scenario__field">
+              <span class="scenario__label">{field.label}</span>
+              {'hint' in field && <span class="scenario__hint">{field.hint}</span>}
+              {field.rows === 1 ? (
+                <input type="text" name={field.id} autocomplete="off" />
+              ) : (
+                <textarea name={field.id} rows={field.rows} />
+              )}
+            </label>
+          ))}
+          <button type="button" class="scenario__remove">
+            Usuń ten scenariusz
+          </button>
+        </fieldset>
+      </li>
+    </template>
+  </main>
+</PageLayout>
+
+<script>
+  import '../scenarios/scenarios';
+</script>

@@ -16,11 +16,12 @@ src/
 ├─ content/recipes/      # one Markdown file per recipe (§ Recipe files)
 ├─ content.config.ts     # the recipes' schema: the build fails on a wrong file
 ├─ pages/                # routes only: index, przepisy/ (the list, [slug] a recipe), o-stronie,
-│                        # prywatnosc, 404; endpoints robots.txt.ts,
+│                        # prywatnosc, 404, scenariusze (temporary, unlisted); endpoints robots.txt.ts,
 │                        # .well-known/security.txt.ts
 ├─ recipes/              # RecipePage, RecipeList, Finder (match.ts its logic, finder.ts the page);
 │                        # side.ts; labels.ts (meals, heat, statuses and amounts in Polish), recipes.ts
 │                        # (the collection A–Z, a recipe's products), jsonLd.ts
+├─ scenarios/            # /scenariusze/ (temporary): fields.ts, text.ts (the file), scenarios.ts
 └─ shared/               # the site shell: styles.css (tokens, reset, base), fonts.css, consts.ts
                          # (AUTHOR, SITE_NAME), pages.ts (menu, footer), slug.ts,
                          # typeset.ts (no-break spaces, also in Markdown); PageLayout, SiteHeader,
