@@ -29,7 +29,7 @@ are always at hand.
 | RECIPE-13 | **Links** to the family's recipe for a sauce or side named in it                                                                    |
 | RECIPE-14 | **What goes with it**: sides and salads from the site                                                                               |
 | RECIPE-15 | **Similar recipes** under it                                                                                                        |
-| RECIPE-16 | **The family's photo** of the dish, small and light                                                                                 |
+| RECIPE-16 | **The family's photo** of the dish: one per recipe, where the family has taken one; small and light                                 |
 | RECIPE-17 | **The family's log**: when it was cooked, for whom, what changed                                                                    |
 | RECIPE-18 | **Scale the recipe** by servings or by pieces („15 naleśników zamiast 30”), or a cake to another tin (TOOL-1); every amount follows |
 | RECIPE-19 | **Keep the screen on** while cooking, on request                                                                                    |
@@ -39,6 +39,6 @@ are always at hand.
 | RECIPE-23 | **Print the ingredients only**, as a shopping list                                                                                  |
 | RECIPE-24 | **Versions of one dish**, including machine versions (MACH-2) — presentation undecided                                              |
 | RECIPE-25 | **The draft mark** „Do sprawdzenia” and the sources the draft is based on                                                           |
-| RECIPE-26 | **Who the recipe is from**, when a recipe comes from another family member                                                          |
+| RECIPE-26 | **Who the recipe is from**: a name, later perhaps a link; shown only where known                                                    |
 | RECIPE-27 | **Scale by an ingredient**: say how much of one ingredient there is („mam 300 g mąki”); every amount follows                        |
 | RECIPE-28 | **A scaled recipe stays scaled** when sent as a link and when printed                                                               |

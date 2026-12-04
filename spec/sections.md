@@ -16,11 +16,12 @@ Four sections beyond the recipes. Overview and conventions: [README.md](README.m
 
 ## Składniki (INGR)
 
-| ID     | Feature                                                                          |
-| ------ | -------------------------------------------------------------------------------- |
-| INGR-1 | **A page per ingredient**: what it is, every recipe that uses it                 |
-| INGR-2 | **Ingredients in groups** (vegetables, dairy, meat…) on the section's front page |
-| INGR-3 | Feeds **use up a leftover** (LIST-14)                                            |
+| ID     | Feature                                                                                                                    |
+| ------ | -------------------------------------------------------------------------------------------------------------------------- |
+| INGR-1 | **A page per ingredient**: what it is, every recipe that uses it                                                           |
+| INGR-2 | **Ingredients in groups** (vegetables, dairy, meat…) on the section's front page                                           |
+| INGR-3 | Feeds **use up a leftover** (LIST-14)                                                                                      |
+| INGR-4 | **Season** of a product: the months it is available and the months it is best (tomatoes all year, best in summer); sourced |
 
 ## Sprzęt (KIT)
 

@@ -1,8 +1,51 @@
 # Backlog
 
-The build queue (owner): what to build next, in order, each item pointing at its requirements in
-[spec/](../spec/README.md) by ID. Empty while the spec is written; owner steps below. Delete an item
-when its PR merges or the owner has done it.
+The queue (owner): what to do next, in order, each item pointing at its requirements in
+[spec/](../spec/README.md) by ID. Stages: [workflow.md § From idea to page](workflow.md#from-idea-to-page).
+Delete an item when its PR merges or the owner has done it.
+
+## Next — a buildable spec
+
+In this order; each a PR of its own. Steps 3–7 run per release: the first release's IDs through
+all of them, then it is built, then the next release.
+
+1. **Scenarios** — what the site is for. Three to five real situations, step by step — planning the week on Sunday
+   evening, cooking from a phone with wet hands, a leftover in the fridge, a school morning — each
+   naming the IDs it uses, in a file of the spec. A feature no scenario needs is questioned; a step
+   no feature covers is a gap.
+2. **Priorities**, by scenario: the first version serves the most important scenarios end to end,
+   each next release one more. Every feature ID lands in a release. The feature set will still change; the releases are re-cut then.
+   Proposed with the owners, the owner's wife decides.
+3. **Detail** each ID: behaviour, what it does not do, and the product questions the page depends
+   on answered (e.g. whether a recipe shows spoons or grams) — spec § Conventions.
+4. **Sketches** of the release's pages on a phone: the list with filters and the finder, the recipe
+   page with its new controls, the menu for eleven sections. The form (drawn, or a page on a deploy
+   preview) decided with the first one.
+5. **The owner's wife checks the sketches** against the scenarios, before any code; what she
+   changes goes back into 3.
+6. **Acceptance criteria and the data model.** The criteria final, each checkable on the page; then
+   the recipe data model, from what the sketches show and the criteria need — scaling
+   (RECIPE-18, -27), the shopping list (COOK-1), glasses beside grams (RECIPE-6), the timer
+   (RECIPE-8), the machine settings (MACH-2, -4). Decide against what `autioch/tinctures` does:
+   - **Units** — as tinctures (owner; CONTENT-4): a fixed list (`g`, `ml`, `szt`, `szczypta`,
+     `kropla`, `naOko`), always grams or millilitres, a kitchen measure beside them as text. Here
+     `unit` is free text today („łyżki”, „ząbki”): the recipes move to the fixed list.
+   - **Ranges and „ok.”** (`max`, `approx` there): none here.
+   - **Steps**: there an object (text, a one-word label, a wait, the tools used); here a plain
+     string. The timer and per-step machine settings need an object.
+   - **Parts of the dish**: here sections of ingredients and steps; there one flat list (one method
+     per file, a batch of another size is a log entry, not a version). Versions (RECIPE-24) decide
+     which fits.
+   - **Linked collections** there: Sprzęt (`tools` → equipment), Składniki (ingredient pages by
+     the recipe's names), Porady (`advice` → articles), the log, sources by kind (own, family,
+     site, book — RECIPE-26). The model for KIT, INGR, KNOW, RECIPE-17.
+   - **Reusable code** there: scaling by one ingredient, kept in the URL (`Scale/scale.ts`); the
+     shopping list summed per product and unit (`tools/Shopping/shopping.ts`); the week's plan
+     (`tools/Plan`).
+7. **Tests from the criteria**: one automated browser suite in CI for the interactive parts — the
+   finder, filters, scaling, the shopping list, the plan, the notes;
+   [development.md § Testing](standards/development.md#testing) updated to match. Then the release
+   is built.
 
 ## Owner
 

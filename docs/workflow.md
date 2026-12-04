@@ -7,6 +7,31 @@ it's what you do. Each path names its steps, its stopping points, and what it le
 mid-flight; it doesn't balloon in place. Escalating is cheap — you keep the work and add the missing
 steps. Discovering at close-out that a "small fix" reshaped a data model is not.
 
+## From idea to page
+
+How a product idea becomes a live page. The paths below are steps inside it; each stage leaves its
+result in one place, so a later session picks up where the last stopped.
+
+| Stage               | What happens                                                                                                                                                                                                        | Lives in                                    |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| **1 · Idea**        | Which scenario it helps (a new situation is a new scenario); vetted against sense, the principles and the cost ([Investigate](#investigate) on a real feasibility doubt); rejected, parked, or agreed by the owners | chat; parked → spec § Open issues           |
+| **2 · Requirement** | An agreed idea gets an ID in its area file, in the glossary's words; its scenario names the ID                                                                                                                      | [spec/](../spec/README.md)                  |
+| **3 · Priority**    | Which release it belongs to: the release whose scenario needs it                                                                                                                                                    | [backlog.md](backlog.md)                    |
+| **4 · Detail**      | Behaviour, what it does not do; the product questions the page depends on answered                                                                                                                                  | the area file                               |
+| **5 · Design**      | A sketch of each new page or layout on a phone; the owner's wife checks it against the scenarios before any code                                                                                                    | the PR that agrees it                       |
+| **6 · Specify**     | Acceptance criteria, final and checkable on the page; then the data model the sketch and criteria need; the test cases from the criteria                                                                            | the area file; the model in architecture.md |
+| **7 · Build**       | [Feature](#feature) (or [Bounded](#bounded) when small), planned from the IDs                                                                                                                                       | the branch                                  |
+| **8 · Verify**      | Every acceptance criterion checked on the deploy preview, the automated checks green                                                                                                                                | the PR                                      |
+| **9 · Review**      | The owners look at the preview; "merge" ships it                                                                                                                                                                    | the PR                                      |
+| **10 · Use**        | The owner's wife adds recipes and the family cooks from the site; what is missing or wrong starts again at 1                                                                                                        | —                                           |
+
+**Why this order:** situations first, then what serves them, then how it looks, and only then how
+it is stored — design asks for what the data must hold, not the other way round (the user-centred
+order of ISO 9241-210 and the Double Diamond). Stages 4–10 run **per release**, smallest first.
+**Ready to build:** every ID in the release has passed 2–6. **Done:** its acceptance criteria are
+checked on the preview, the docs synced, the PR merged. Nothing skips a stage; a small change passes
+through it quickly, not around it.
+
 ## Investigate
 
 For an unproven idea, before any spec. **No app code.** The output is a **verdict**, delivered in
@@ -72,6 +97,8 @@ A real feature: a new data model or contract, several modules, or open product q
 
 ### 1 · Agree the spec
 
+A feature builds IDs that are ready in [spec/](../spec/README.md) ([stages 2–6](#from-idea-to-page));
+a gap found here is detailed there first, so the spec, not the plan, holds the contract.
 The contract — _what_ and _why_, settled **before any code**. Elicit it: target user and problem,
 exact behavior, in and out of scope, data-model changes, UI placement, platform constraints, i18n,
 and **testable acceptance criteria**. Batch related questions; propose defaults grounded in the docs.
