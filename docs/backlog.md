@@ -6,7 +6,8 @@ Delete an item when its PR merges or the owner has done it.
 
 ## Next — a buildable spec
 
-In this order; each a PR of its own.
+In this order; each a PR of its own. Steps 3–7 run per release: the first release's IDs through
+all of them, then it is built, then the next release.
 
 1. **Scenarios** — what the site is for. Three to five real situations, step by step — planning the week on Sunday
    evening, cooking from a phone with wet hands, a leftover in the fridge, a school morning — each
@@ -15,9 +16,17 @@ In this order; each a PR of its own.
 2. **Priorities**, by scenario: the first version serves the most important scenarios end to end,
    each next release one more. Every feature ID lands in a release. The feature set will still change; the releases are re-cut then.
    Proposed with the owners, the owner's wife decides.
-3. **The recipe data model** — blocks scaling (RECIPE-18, -27), the shopping list (COOK-1),
-   glasses beside grams (RECIPE-6), the timer (RECIPE-8) and the machine settings (MACH-2, -4).
-   Decide against what `autioch/tinctures` already does:
+3. **Detail** each ID: behaviour, what it does not do, and the product questions the page depends
+   on answered (e.g. whether a recipe shows spoons or grams) — spec § Conventions.
+4. **Sketches** of the release's pages on a phone: the list with filters and the finder, the recipe
+   page with its new controls, the menu for eleven sections. The form (drawn, or a page on a deploy
+   preview) decided with the first one.
+5. **The owner's wife checks the sketches** against the scenarios, before any code; what she
+   changes goes back into 3.
+6. **Acceptance criteria and the data model.** The criteria final, each checkable on the page; then
+   the recipe data model, from what the sketches show and the criteria need — scaling
+   (RECIPE-18, -27), the shopping list (COOK-1), glasses beside grams (RECIPE-6), the timer
+   (RECIPE-8), the machine settings (MACH-2, -4). Decide against what `autioch/tinctures` does:
    - **Units**: there a fixed list (`g`, `ml`, `szt`, `szczypta`, `kropla`, `naOko`), always grams
      or millilitres, a kitchen measure beside them as text; here `unit` is free text („łyżki”,
      „ząbki”). Summing and scaling need a fixed list; open: whether łyżka and szklanka are units
@@ -34,14 +43,10 @@ In this order; each a PR of its own.
    - **Reusable code** there: scaling by one ingredient, kept in the URL (`Scale/scale.ts`); the
      shopping list summed per product and unit (`tools/Shopping/shopping.ts`); the week's plan
      (`tools/Plan`).
-4. **Detail each area** — behaviour, acceptance criteria, what it does not do, open questions
-   (spec § Conventions) — the first release's IDs first, then each release in turn.
-5. **Sketches** of the first release's pages on a phone: the list with filters and the finder, the
-   recipe page with its new controls, the menu for eleven sections. Agreed before code; the form
-   (drawn, or a page on a deploy preview) decided with the first one.
-6. **Testing the interactive parts**: one automated browser suite in CI for the finder, filters,
-   scaling, the shopping list, the plan and the notes, written from the acceptance criteria;
-   [development.md § Testing](standards/development.md#testing) updated to match.
+7. **Tests from the criteria**: one automated browser suite in CI for the interactive parts — the
+   finder, filters, scaling, the shopping list, the plan, the notes;
+   [development.md § Testing](standards/development.md#testing) updated to match. Then the release
+   is built.
 
 ## Owner
 
