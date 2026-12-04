@@ -54,19 +54,19 @@ beside it.
 
 ## Site map
 
-| Page             | Holds                                                              | Area       |
-| ---------------- | ------------------------------------------------------------------ | ---------- |
-| Strona główna    | What the site is, the way into the list, recommended recipes       | SITE       |
-| Przepisy         | Every recipe: orders, filters, search, „Co mam w domu?”            | LIST       |
-| A recipe         | The recipe itself                                                  | RECIPE     |
-| Chcemy spróbować | Recipes waiting to be cooked (a page or a filter: open)            | LIST       |
-| Narzędzia        | Converters, the shopping list, the week's plan                     | TOOL, COOK |
-| Baza wiedzy      | Freezing, substitutions, techniques, Słowniczek, what can go wrong | KNOW       |
-| Składniki        | A page per ingredient and the recipes that use it                  | INGR       |
-| Sprzęt           | The family's kitchen kit and what it is used for                   | KIT        |
-| Śniadaniówki     | School lunch boxes                                                 | LUNCH      |
-| O stronie        | Whose recipes, where the drafts come from                          | SITE       |
-| Prywatność       | What the host sees of a visit; that nothing is collected           | SITE       |
+| Page             | Holds                                                                                    | Area       |
+| ---------------- | ---------------------------------------------------------------------------------------- | ---------- |
+| Strona główna    | What the site is, the way into the list, recommended recipes                             | SITE       |
+| Przepisy         | Every recipe: orders, filters, search, „Co mam w domu?”                                  | LIST       |
+| A recipe         | The recipe itself                                                                        | RECIPE     |
+| Chcemy spróbować | Recipes waiting to be cooked (a page or a filter: open)                                  | LIST       |
+| Narzędzia        | Converters, the shopping list, the week's plan                                           | TOOL, COOK |
+| Baza wiedzy      | Freezing, substitutions, techniques, Słowniczek, what can go wrong, safety, why it works | KNOW       |
+| Składniki        | A page per ingredient and the recipes that use it                                        | INGR       |
+| Sprzęt           | The family's kitchen kit and what it is used for                                         | KIT        |
+| Śniadaniówki     | School lunch boxes                                                                       | LUNCH      |
+| O stronie        | Whose recipes, where the drafts come from                                                | SITE       |
+| Prywatność       | What the host sees of a visit; that nothing is collected                                 | SITE       |
 
 ## Requirements
 
@@ -77,7 +77,7 @@ beside it.
 | COOK                   | [cooking.md](cooking.md)               | The shopping list, the week's plan, the calendar, labels                                       |
 | TOOL                   | [tools.md](tools.md)                   | Another tin or pot, kitchen measures                                                           |
 | KNOW, INGR, KIT, LUNCH | [sections.md](sections.md)             | Baza wiedzy, Składniki, Sprzęt, Śniadaniówki                                                   |
-| MACH                   | [machines.md](machines.md)             | Thermomix, Lidlomix, Cookidoo, shopping-list apps                                              |
+| MACH                   | [machines.md](machines.md)             | Thermomix, Lidlomix, other kit, Cookidoo, shopping-list apps                                   |
 | SITE                   | [site.md](site.md)                     | Home page, light and dark look, whose site, O stronie, Prywatność, menu                        |
 | CONTENT                | [recipe-content.md](recipe-content.md) | What a recipe holds, drafts and sources                                                        |
 
@@ -90,7 +90,8 @@ itself is out of scope.
 ## Out of scope
 
 - Accounts, comments, ratings, newsletters, ads, a shop, affiliate links.
-- Nutrition: calories, diets, health claims, composed lunch boxes.
+- Nutrition: calories, diets and diet tags (wegetariańskie, wegańskie…), health claims, composed
+  lunch boxes.
 - Video; other languages.
 - Working without an internet connection.
 - Adding or editing recipes on the site itself.
@@ -104,7 +105,9 @@ itself is out of scope.
 - **Possible, not in scope:** where a dish comes from (one line); what's in season; one suggested
   recipe by a main ingredient (dynia, kalafior); a photo of the handwritten original; chosen
   recipes printed as a notebook; a list of what can go in a lunch box, by groups; what the children
-  like.
+  like; the meals on the home page.
+- **Copying** (SITE): whether and how the site says its recipes are not to be taken — research
+  first, then a decision.
 
 ## Conventions
 

@@ -26,7 +26,7 @@ people who build and run the site. A new term is added here before it is used an
 | **wersja** (version)                | Another way to make the same dish: another method, a machine, another source                                 | site |
 | **uwagi** (notes)                   | What the family adds after the steps: tips, what went wrong, a milder version for children                   | site |
 | **zamiennik** (substitute)          | An ingredient that can replace another                                                                       | site |
-| **znaczek** (tag)                   | A label a recipe carries to be found by: wegetariańskie, na szybko, dla gości, do szkoły…                    | site |
+| **znaczek** (tag)                   | A label a recipe carries to be found by: na szybko, dla gości, do szkoły…                                    | site |
 | **dziennik** (log)                  | The family's record of a recipe: when it was cooked, for whom, what changed                                  | site |
 | **notatka** (note)                  | A reader's own note on a recipe, kept only on their device                                                   | site |
 

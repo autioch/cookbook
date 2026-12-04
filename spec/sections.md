@@ -11,6 +11,8 @@ Four sections beyond the recipes. Overview and conventions: [README.md](README.m
 | KNOW-3 | **Techniques** the recipes rely on                                                                                                                   |
 | KNOW-4 | **Słowniczek**: every term of the [glossary](glossary.md) marked for the site, and the kitchen words the recipes use; a term in a recipe links to it |
 | KNOW-5 | **What can go wrong**, gathered from the recipes' tips                                                                                               |
+| KNOW-6 | **Safety in the kitchen**: e.g. which glass dishes take the oven, and why glass cracks when heated or cooled suddenly; sourced                       |
+| KNOW-7 | **Why it works**: what happens in the food, e.g. what kneading does to pizza dough (gluten); sourced                                                 |
 
 ## Składniki (INGR)
 

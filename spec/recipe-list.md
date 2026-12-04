@@ -17,7 +17,7 @@ conventions: [README.md](README.md).
 | LIST-8  | Filter **easy to reheat**                                                                                                                                              |
 | LIST-9  | Filter **keeps and freezes** (RECIPE-3)                                                                                                                                |
 | LIST-10 | Filter **made ahead**: can be made the day before or in the morning                                                                                                    |
-| LIST-11 | Filters by **tag**: vegetarian, for guests, from the oven, for the freezer, for school                                                                                 |
+| LIST-11 | Filters by **tag**: for guests, from the oven, for the freezer, for school                                                                                             |
 | LIST-12 | Filters by **kitchen kit**: air fryer, slow cooker, multicooker, Thermomix, Lidlomix                                                                                   |
 | LIST-13 | **Search by name**                                                                                                                                                     |
 | LIST-14 | **Use up a leftover**: the recipes that use the rest of a product, or yesterday's cooked rice or stale bread                                                           |

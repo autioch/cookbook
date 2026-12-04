@@ -40,3 +40,5 @@ are always at hand.
 | RECIPE-24 | **Versions of one dish**, including machine versions (MACH-2) — presentation undecided                                              |
 | RECIPE-25 | **The draft mark** „Do sprawdzenia” and the sources the draft is based on                                                           |
 | RECIPE-26 | **Who the recipe is from**, when a recipe comes from another family member                                                          |
+| RECIPE-27 | **Scale by an ingredient**: say how much of one ingredient there is („mam 300 g mąki”); every amount follows                        |
+| RECIPE-28 | **A scaled recipe stays scaled** when sent as a link and when printed                                                               |
