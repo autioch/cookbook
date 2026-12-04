@@ -8,13 +8,13 @@ Delete an item when its PR merges or the owner has done it.
 
 In this order; each a PR of its own.
 
-1. **Priorities.** Every feature ID into a release: the first version, then the next ones, each
-   small enough to use on its own. The feature set will still change; the releases are re-cut then.
-   Proposed with the owners, the owner's wife decides.
-2. **Scenarios.** Three to five real situations, step by step — planning the week on Sunday
+1. **Scenarios** — what the site is for. Three to five real situations, step by step — planning the week on Sunday
    evening, cooking from a phone with wet hands, a leftover in the fridge, a school morning — each
-   naming the IDs it uses. A feature no scenario needs is questioned; a step no feature covers is a
-   gap.
+   naming the IDs it uses, in a file of the spec. A feature no scenario needs is questioned; a step
+   no feature covers is a gap.
+2. **Priorities**, by scenario: the first version serves the most important scenarios end to end,
+   each next release one more. Every feature ID lands in a release. The feature set will still change; the releases are re-cut then.
+   Proposed with the owners, the owner's wife decides.
 3. **The recipe data model** — blocks scaling (RECIPE-18, -27), the shopping list (COOK-1),
    glasses beside grams (RECIPE-6), the timer (RECIPE-8) and the machine settings (MACH-2, -4).
    Decide against what `autioch/tinctures` already does:
