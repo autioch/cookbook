@@ -14,6 +14,11 @@ process routine request data; there is no app analytics, cookie or account.
 a script (today the list's finder) reads the page and its own fields and may write the URL's
 query, nothing else. Outbound links (sources) are plain links: the visitor decides to follow them.
 
+**One exception, temporary (owner):** `/scenariusze/`, where the owner's wife describes how she
+plans and cooks, keeps her text in `localStorage` (`kuchnia-scenariusze-v1`) and hands it over as
+a text file she downloads or shares herself; nothing is sent by the page. It is unlisted (no menu
+entry, no link) and removed once her scenarios are in [spec/scenarios.md](../../spec/scenarios.md).
+
 **Editing** is outside this model: whatever lets the owner's wife edit recipes
 ([research/cms.md](../research/cms.md)) must write files to the repo, never run on the site — a
 login, an `/admin/` page or a request from the page ends this model.

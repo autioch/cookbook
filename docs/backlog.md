@@ -9,7 +9,10 @@ Delete an item when its PR merges or the owner has done it.
 In this order; each a PR of its own. Steps 3–7 run per release: the first release's IDs through
 all of them, then it is built, then the next release.
 
-1. **Scenarios** — what the site is for. Three to five real situations, step by step — planning the week on Sunday
+1. **Scenarios** — what the site is for. The owners' first three are in
+   [spec/scenarios.md](../spec/scenarios.md); the owner's wife adds hers on `/scenariusze/` and sends
+   the file; then they are merged, the gaps decided, and the page and its
+   [security exception](standards/security.md#trust-model) removed. Three to five real situations, step by step — planning the week on Sunday
    evening, cooking from a phone with wet hands, a leftover in the fridge, a school morning — each
    naming the IDs it uses, in a file of the spec. A feature no scenario needs is questioned; a step
    no feature covers is a gap.

@@ -78,6 +78,7 @@ beside it.
 | KNOW, INGR, KIT, LUNCH | [sections.md](sections.md)             | Baza wiedzy, Składniki, Sprzęt, Śniadaniówki                                                   |
 | MACH                   | [machines.md](machines.md)             | Thermomix, Lidlomix, other kit, Cookidoo, shopping-list apps                                   |
 | SITE                   | [site.md](site.md)                     | Home page, light and dark look, whose site, O stronie, Prywatność, menu                        |
+| SCEN                   | [scenarios.md](scenarios.md)           | The situations the site must help in, and the requirements that serve each                     |
 | CONTENT                | [recipe-content.md](recipe-content.md) | What a recipe holds, drafts and sources                                                        |
 
 ## Success
